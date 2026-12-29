@@ -323,7 +323,7 @@ const BODY_HTML = `<header class="topnav" id="topnav">
       </details>
       <details>
         <summary>Bagaimana cara survey dan penawaran?</summary>
-        <p>Lokasi dapat dicek mandiri dari eksterior via titik Maps. Untuk cek interior dan negosiasi, hubungi WA 089619093961.</p>
+        <p>Lokasi dapat dicek mandiri dari eksterior via titik Maps. Untuk cek interior dan negosiasi, hubungi lewat tombol WhatsApp.</p>
       </details>
     </div>
   </div>
@@ -355,7 +355,7 @@ const BODY_HTML = `<header class="topnav" id="topnav">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.7.9 3.7 1.4 5.8 1.4 6.6 0 12-5.4 12-12S18.6 0 12 0zm5.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
         Buka WhatsApp Sekarang
       </a>
-      <span class="phone">0896-1909-3961</span>
+      <span class="phone">YOUR_WHATSAPP_NUMBER</span>
       <p class="sub">Respon cepat · Langsung owner · Nego terbuka</p>
     </div>
   </div>
@@ -416,7 +416,7 @@ export const Route = createFileRoute("/")({
       },
       {
             "name": "description",
-            "content": "Workshop eks Kriya Works Purworejo dijual. LT 2.893m², SHM tangan pertama, listrik 35kVA, 3 oven kiln dry, pinggir jalan nasional. Harga 6M nego. WA 089619093961."
+            "content": "Workshop eks Kriya Works Purworejo dijual. LT 2.893m², SHM tangan pertama, listrik 35kVA, 3 oven kiln dry, pinggir jalan nasional. Harga 6M nego."
       },
       {
             "name": "keywords",
@@ -544,7 +544,7 @@ export const Route = createFileRoute("/")({
       },
       {
             "type": "application/ld+json",
-            "children": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Workshop Industri Purworejo\",\n  \"image\": \"https://workshop-purworejo.netlify.app/og-image.jpg\",\n  \"telephone\": \"+6289619093961\",\n  \"priceRange\": \"Rp 6.000.000.000\",\n  \"url\": \"https://workshop-purworejo.netlify.app\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Pitaran Lor, Candisari, Kec. Banyuurip\",\n    \"addressLocality\": \"Purworejo\",\n    \"addressRegion\": \"Jawa Tengah\",\n    \"postalCode\": \"54171\",\n    \"addressCountry\": \"ID\"\n  },\n  \"geo\": { \"@type\": \"GeoCoordinates\", \"latitude\": -7.7266923, \"longitude\": 109.963951 }\n}"
+            "children": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"LocalBusiness\",\n  \"name\": \"Workshop Industri Purworejo\",\n  \"image\": \"https://workshop-purworejo.netlify.app/og-image.jpg\",\n  \"priceRange\": \"Rp 6.000.000.000\",\n  \"url\": \"https://workshop-purworejo.netlify.app\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"Pitaran Lor, Candisari, Kec. Banyuurip\",\n    \"addressLocality\": \"Purworejo\",\n    \"addressRegion\": \"Jawa Tengah\",\n    \"postalCode\": \"54171\",\n    \"addressCountry\": \"ID\"\n  },\n  \"geo\": { \"@type\": \"GeoCoordinates\", \"latitude\": -7.7266923, \"longitude\": 109.963951 }\n}"
       },
       {
             "type": "application/ld+json",
@@ -552,7 +552,7 @@ export const Route = createFileRoute("/")({
       },
       {
             "type": "application/ld+json",
-            "children": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\"@type\":\"Question\",\"name\":\"Apakah workshop ini masih beroperasi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tidak. Workshop dijual dalam kondisi kosong tanpa mesin. Bangunan, oven, dan infrastruktur listrik tersedia untuk pembeli.\"}},\n    {\"@type\":\"Question\",\"name\":\"Apakah bisa KPR atau KPA bank?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Status SHM memungkinkan pemrosesan KPA (Kredit Pemilikan Aset) komersial. Skema pembayaran didiskusikan langsung saat negosiasi serius.\"}},\n    {\"@type\":\"Question\",\"name\":\"Apakah oven kayu masih bisa digunakan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kondisi oven dapat dicek saat survey lokasi. Hubungi kami untuk jadwal inspeksi.\"}},\n    {\"@type\":\"Question\",\"name\":\"Bagaimana cara survey dan penawaran?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lokasi dapat dicek mandiri dari eksterior via titik Maps. Untuk cek interior dan negosiasi, hubungi WA 089619093961.\"}}\n  ]\n}"
+            "children": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\"@type\":\"Question\",\"name\":\"Apakah workshop ini masih beroperasi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tidak. Workshop dijual dalam kondisi kosong tanpa mesin. Bangunan, oven, dan infrastruktur listrik tersedia untuk pembeli.\"}},\n    {\"@type\":\"Question\",\"name\":\"Apakah bisa KPR atau KPA bank?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Status SHM memungkinkan pemrosesan KPA (Kredit Pemilikan Aset) komersial. Skema pembayaran didiskusikan langsung saat negosiasi serius.\"}},\n    {\"@type\":\"Question\",\"name\":\"Apakah oven kayu masih bisa digunakan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kondisi oven dapat dicek saat survey lokasi. Hubungi kami untuk jadwal inspeksi.\"}},\n    {\"@type\":\"Question\",\"name\":\"Bagaimana cara survey dan penawaran?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lokasi dapat dicek mandiri dari eksterior via titik Maps. Untuk cek interior dan negosiasi, hubungi lewat tombol WhatsApp.\"}}\n  ]\n}"
       }
 ],
   }),
